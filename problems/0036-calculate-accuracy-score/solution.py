@@ -1,13 +1,16 @@
-import torch
-from typing import Union
+from tinygrad.tensor import Tensor
+import numpy as np
 
-def accuracy_score(y_true: Union[torch.Tensor, list, "np.ndarray"],
-                   y_pred: Union[torch.Tensor, list, "np.ndarray"]) -> float:
+def accuracy_score(y_true: Tensor, y_pred: Tensor) -> float:
     """
-    Compute the accuracy: fraction of matching elements in y_true and y_pred.
-    Both inputs may be torch.Tensor, list, or numpy.ndarray.
+    Calculate the accuracy score of model predictions.
+    
+    Args:
+        y_true: Tensor of true labels
+        y_pred: Tensor of predicted labels
+    
+    Returns:
+        Accuracy score as a float
     """
-    # Your implementation here
-    y_true = torch.as_tensor(y_true)
-    y_pred = torch.as_tensor(y_pred, device=y_true.device)
-    return (y_true == y_pred).float().mean().item()
+    
+    return (y_true == y_pred).mean().item()
