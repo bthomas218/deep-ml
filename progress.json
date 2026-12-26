@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T21:10:44.427Z",
+  "generated_at": "2026-12-26T16:29:27.324Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -117,6 +117,19 @@
       "last_pushed_at": "2026-12-25T21:10:52.367Z",
       "language": "python",
       "lines": 7
+    },
+    "intuition:move-together": {
+      "kind": "intuition",
+      "id": "move-together",
+      "title": "Do they move together?",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/move-together",
+      "path": "intuition/move-together-do-they-move-together",
+      "first_solved_at": "2026-12-26T16:29:26.215Z",
+      "last_pushed_at": "2026-12-26T16:29:26.215Z",
+      "language": "python",
+      "lines": 12
     }
   }
 }
