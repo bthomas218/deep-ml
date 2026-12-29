@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:53:58.086Z",
+  "generated_at": "2026-12-29T13:03:45.878Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -313,6 +313,19 @@
       "last_pushed_at": "2026-12-28T14:53:56.580Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:same-birthday": {
+      "kind": "intuition",
+      "id": "same-birthday",
+      "title": "Same birthday in the room",
+      "difficulty": "easy",
+      "category": "Counting chances",
+      "url": "https://www.deep-ml.com/intuition/same-birthday",
+      "path": "intuition/same-birthday-same-birthday-in-the-room",
+      "first_solved_at": "2026-12-29T13:03:45.045Z",
+      "last_pushed_at": "2026-12-29T13:03:45.045Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
