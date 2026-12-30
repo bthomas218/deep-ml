@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:37:59.172Z",
+  "generated_at": "2026-12-30T16:09:01.497Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -361,6 +361,19 @@
       "path": "math/0033-expectation-and-variance-algebra",
       "first_solved_at": "2026-12-30T15:38:04.079Z",
       "last_pushed_at": "2026-12-30T15:38:04.079Z"
+    },
+    "intuition:direction-that-survives": {
+      "kind": "intuition",
+      "id": "direction-that-survives",
+      "title": "The direction that survives",
+      "difficulty": "easy",
+      "category": "Shapes in space",
+      "url": "https://www.deep-ml.com/intuition/direction-that-survives",
+      "path": "intuition/direction-that-survives-the-direction-that-survives",
+      "first_solved_at": "2026-12-30T16:09:06.235Z",
+      "last_pushed_at": "2026-12-30T16:09:06.235Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
