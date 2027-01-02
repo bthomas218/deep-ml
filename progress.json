@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T03:08:35.470Z",
+  "generated_at": "2027-01-02T03:17:46.841Z",
   "items": {
     "problem:36": {
       "kind": "problem",
@@ -398,6 +398,19 @@
       "path": "math/0017-covariance-and-correlation",
       "first_solved_at": "2027-01-02T03:08:34.023Z",
       "last_pushed_at": "2027-01-02T03:08:34.023Z"
+    },
+    "intuition:the-shadow": {
+      "kind": "intuition",
+      "id": "the-shadow",
+      "title": "The shadow",
+      "difficulty": "easy",
+      "category": "How similar",
+      "url": "https://www.deep-ml.com/intuition/the-shadow",
+      "path": "intuition/the-shadow-the-shadow",
+      "first_solved_at": "2027-01-02T03:17:45.378Z",
+      "last_pushed_at": "2027-01-02T03:17:45.378Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
