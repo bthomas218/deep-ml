@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**33** solved · 9 problems · 0 labs · 9 math · 15 intuition
+**34** solved · 10 problems · 0 labs · 9 math · 15 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -20,6 +20,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Derivative of a Polynomial](https://www.deep-ml.com/problems/116) | easy | 2026-12-26 | [solution](problems/0116-derivative-of-a-polynomial) |
 | [Dot Product Calculator](https://www.deep-ml.com/problems/83) | easy | 2026-12-26 | [solution](problems/0083-dot-product-calculator) |
 | [Mean Squared Error from Scratch](https://www.deep-ml.com/problems/1228) | easy | 2026-12-27 | [solution](problems/1228-mean-squared-error-from-scratch) |
+| [Reshape Matrix](https://www.deep-ml.com/problems/3) | easy | 2027-01-02 | [solution](problems/0003-reshape-matrix) |
 | [Vector Element-wise Sum](https://www.deep-ml.com/problems/121) | easy | 2026-12-26 | [solution](problems/0121-vector-element-wise-sum) |
 
 ## Math
